@@ -18,12 +18,7 @@
         "Newtonsoft.Json.dll",
         "UnityModManager.dll",
         "System.Windows.Forms.dll",
-        "BepInEx.dll",
-        "JipperResourcePack.dll",
-        "JALib.dll",
-        "AdofaiTweaks.dll",
-        "JALib.Bootstrap.dll",
-        "KeyboardChatterBlocker.dll"
+        "BepInEx.dll"
     ],
     "autoReferenced": true,
     "defineConstraints": [],

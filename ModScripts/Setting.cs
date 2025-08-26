@@ -166,11 +166,6 @@ namespace YoonKeyViewer
                 };
                 var json = JsonConvert.SerializeObject(this, settings);
                 File.WriteAllText(filepath, json);
-
-                //if (KeyCodeJipperResourcePack)
-                //{
-                //    JipperResourcePackAPI.SaveSetting(); // Optional: stub or remove if needed
-                //}
             }
             catch (Exception e)
             {

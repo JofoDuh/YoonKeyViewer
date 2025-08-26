@@ -1,11 +1,9 @@
 ﻿using HarmonyLib;
-using JipperResourcePack.Keyviewer;
 using System;
 using System.Linq;
 using System.Reflection;
 using System.Threading;
 using UnityEngine;
-using System.IO;
 using YoonKeyViewer.Component;
 
 #if UNITYMODMANAGER
