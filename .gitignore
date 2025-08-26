@@ -7,9 +7,5 @@ bin/
 obj/
 
 # Library
-packages/
-Scenes
-Scenes.meta
-YoonKeyViewerManifest.asset
-YoonKeyViewerManifest.asset.meta
+README.md.meta
 LICENSE.meta
