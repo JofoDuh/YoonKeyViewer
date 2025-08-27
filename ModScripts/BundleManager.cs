@@ -1,5 +1,4 @@
-﻿using System.IO;
-using UnityEngine;
+﻿using UnityEngine;
 using Object = UnityEngine.Object;
 
 namespace YoonKeyViewer
@@ -23,7 +22,7 @@ namespace YoonKeyViewer
 
         public LineBundleManager()
         {
-            Bundle = AssetBundle.LoadFromFile(Path.Combine(Main.ModPath, "ykv_assets.bundle"));
+            Bundle = AssetBundle.LoadFromFile(FilesUtility.GetAssetBundlePath("line.bundle"));
             PressedKeySprites = new Sprite[16];
             UnpressedKeySprites = new Sprite[2];
             foreach (Object asset in Bundle.LoadAllAssets())
@@ -100,7 +99,7 @@ namespace YoonKeyViewer
 
         public YoonBundleManager()
         {
-            Bundle = AssetBundle.LoadFromFile(Path.Combine(Main.ModPath, "ykv_assets.bundle"));
+            Bundle = AssetBundle.LoadFromFile(FilesUtility.GetAssetBundlePath("ykv_assets.bundle"));
             PressedKeySprites = new Sprite[16];
             UnpressedKeySprites = new Sprite[2];
             FPressedKeySprites = new Sprite[2];

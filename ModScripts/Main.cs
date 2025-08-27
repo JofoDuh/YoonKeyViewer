@@ -31,10 +31,10 @@ namespace YoonKeyViewer
             setting = Setting.Load(modEntry);
             ModEntry = modEntry;
             Logger = modEntry.Logger;
+            ModPath = modEntry.Path;
             modEntry.OnToggle = OnToggle;
             modEntry.OnGUI = OnGUI;
             modEntry.OnSaveGUI = OnSaveGUI;
-            ModPath = modEntry.Path;
         }
 
         private static bool OnToggle(UnityModManager.ModEntry modEntry, bool value)
