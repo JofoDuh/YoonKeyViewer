@@ -407,7 +407,7 @@ namespace YoonKeyViewer
 #if BEPINEX
 using BepInEx;
 using BepInEx.Logging;
-using System.Diagnostics.Eventing.Reader;
+using System.IO;
 
 namespace YoonKeyViewer
 {

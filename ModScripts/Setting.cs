@@ -126,7 +126,7 @@ namespace YoonKeyViewer
         public bool HideFeetKeyboard = false;
         public bool ShareJipperResourcePack = true;
 
-        [JsonIgnore] // Replace [DataExclude]
+        [JsonIgnore]
         public bool KeyCodeJipperResourcePack = false;
 
         public KeyCode[] KeyCodes = new KeyCode[]
@@ -150,7 +150,6 @@ namespace YoonKeyViewer
                 return localizedText;
             }
 
-            // Fallback to English or key
             return langDict?.TryGetValue(SystemLanguage.English, out var fallback) == true ? fallback : key;
         }
 
